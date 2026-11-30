@@ -1,0 +1,13 @@
+{
+  "inference_engine": "llama.cpp",
+  "model_id": "unsloth/Inkling-2-Mini-GGUF:IQ3_XXS",
+  "name": "Inkling 2 Mini 26.4B A3.4B",
+  "category": "30B sparse",
+  "verdict": "pass-correct",
+  "tool_calls": "list_directory({\"path\":\".\"})\nread_file({\"path\":\"package.json\"})\nread_file({\"path\":\"README.md\"})\nrun_shell_command({\"command\":\"find src docs tests -type f | head -50\"})\nread_file({\"path\":\"src/cli.ts\"})\nread_file({\"path\":\"src/run.ts\"})\nread_file({\"path\":\"src/tools/index.ts\"})\nread_file({\"path\":\"src/utils.ts\"})\nread_file({\"path\":\"docs/ollama.md\"})\nread_file({\"path\":\"src/settings.ts\"})\nread_file({\"path\":\"src/session.ts\"})\nrun_shell_command({\"command\":\"ls tests docs src && cat src/thinking.ts | head -40 && cat src/io.ts | head -40\"})\nrun_shell_command({\"command\":\"grep -rn \\\"web\\\" src docs README.md | head\"})\nrun_shell_command({\"command\":\"cat > README.md << 'EOF'\\n...\ngrep_search({\"query\":\"name: \\\"|export const\"})\ngrep_search({\"isRegexp\":true,\"query\":\"name: \\\"\"})",
+  "total_tokens": 16119,
+  "reasoning": "low",
+  "supports_preserve_reasoning": true,
+  "sampling_parameters": "temp = 1.0, top-p = 1.0, top-k = 0, min-p = 0.0, ctk = q8_0, ctv = q8_0",
+  "observations": "This is the second run for this model, testing a different quantization and reasoning effort.\n\nWith low reasoning effort, it read the core files and identified the target issue without attempting to inspect the Git history.\n\nThe updated `README.md`:\n- Removes all references to the removed feature. (**Correct**)\n- Adds a new \"Tools\" section. (**Acceptable**)\n- Makes minor adjustments to other sections. (**Acceptable**)"
+}

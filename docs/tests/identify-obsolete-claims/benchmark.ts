@@ -85,6 +85,7 @@ const resultFiles = [
   "ornith-ai-Ornith-1.5-9B-GGUF-Q4_K_M.json",
   "poolside-Laguna-XS-2.1-GGUF-Q4_K_M.json",
   "prism-ml-Ternary-Bonsai-2-27B-gguf-Q2_0.json",
+  "unsloth-Inkling-2-Mini-GGUF-IQ3_XXS.json",
 ];
 
 const resultPath =
