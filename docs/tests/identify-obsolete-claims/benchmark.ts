@@ -82,6 +82,7 @@ const resultFiles = [
   "janhq-Jan-code-4b-gguf-Q8_0.json",
   "nemotron-3-nano-4b.json",
   "north-mini-code-1.0-q4_K_M.json",
+  "openbmb-MiniCPM5-15B-A2.5B-GGUF-Q4_K_M.json",
   "ornith-ai-Ornith-1.5-9B-GGUF-Q4_K_M.json",
   "poolside-Laguna-XS-2.1-GGUF-Q4_K_M.json",
   "prism-ml-Ternary-Bonsai-2-27B-gguf-Q2_0.json",
