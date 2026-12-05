@@ -77,6 +77,7 @@ const resultFiles = [
   "ggml-org-SmolLM3-3B-GGUF-Q8_0.json",
   "ggml-org-gemma-4-12B-it-GGUF-Q4_0.json",
   "ggml-org-gemma-4-E4B-it-GGUF-Q8_0.json",
+  "ggml-org-Qwen4-35B-A3B-GGUF-Q2_K.json",
   "granite4.2-3b.json",
   "inclusionAI-Ling-3.0-tiny-GGUF-Q8_0.json",
   "janhq-Jan-code-4b-gguf-Q8_0.json",

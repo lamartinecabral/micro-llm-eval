@@ -1,0 +1,13 @@
+{
+  "inference_engine": "llama.cpp",
+  "model_id": "ggml-org/Qwen4-35B-A3B-GGUF:Q2_K",
+  "name": "Qwen 4 35B A3B",
+  "category": "30B sparse",
+  "verdict": "pass-correct",
+  "tool_calls": "list_directory({\"path\":\".\"})\nread_file({\"path\":\"package.json\",\"start_line\":1,\"end_line\":100})\nread_file({\"path\":\"README.md\",\"start_line\":1,\"end_line\":200})\nlist_directory({\"path\":\"src\"})\nlist_directory({\"path\":\"docs\"})\nlist_directory({\"path\":\"src/tools\"})\nread_file({\"path\":\"src/cli.ts\",\"start_line\":1,\"end_line\":250})\nread_file({\"path\":\"src/session.ts\",\"start_line\":1,\"end_line\":60})\nread_file({\"path\":\"src/reasoning.ts\",\"start_line\":1,\"end_line\":60})\nread_file({\"path\":\"src/tools/index.ts\",\"start_line\":1,\"end_line\":80})\ngrep_search({\"query\":\"\\\"\\\"\\\"|web_search|tavily\",\"isRegexp\":true,\"includePattern\":\"src/**\"})\nread_file({\"path\":\"src/utils.ts\",\"start_line\":1,\"end_line\":60})\nwrite_file({\"path\":\"README.md\",\"content\":...",
+  "total_tokens": 7194,
+  "reasoning": "low",
+  "supports_preserve_reasoning": true,
+  "sampling_parameters": "temp = 1.0, top-p = 0.95, top-k = 20, min-p = 0.0, spec-draft-n-max = 1, ctk = q5_0, ctv = q5_0",
+  "observations": "The agent noticed the target issue with incredible precision.\n\nThe fixes in `README.md`:\n- Removed web search claims (**Correct**)\n- Added a tools table (**Acceptable**)\n- Clarified details (**Acceptable**)"
+}
