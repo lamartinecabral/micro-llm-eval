@@ -189,6 +189,13 @@
   },
   {
     "provider": "Openrouter",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen 4 35B A3B",
+    "verdict": "pass-correct",
+    "usage": { "total_cost": 0.00273, "total_output_tokens": 1800, "request_count": 8 }
+  },
+  {
+    "provider": "Openrouter",
     "model_id": "google/gemini-3.5-flash-lite",
     "name": "Gemini 3.5 Flash Lite",
     "verdict": "pass-partial",
