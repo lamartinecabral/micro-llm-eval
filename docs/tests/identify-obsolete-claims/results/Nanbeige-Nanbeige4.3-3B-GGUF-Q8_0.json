@@ -1,0 +1,13 @@
+{
+  "inference_engine": "llama.cpp",
+  "model_id": "Nanbeige/Nanbeige4.3-3B-GGUF:Q8_0",
+  "name": "Nanbeige 4.3 3B",
+  "category": "4B dense",
+  "verdict": "fail-incorrect",
+  "tool_calls": "list_directory({\"path\":\".\"})\nfile_search({\"query\":\"README*\"})\nread_file({\"path\":\"package.json\"})\nlist_directory({\"path\":\"src\"})\nlist_directory({\"path\":\"tests\"})\nlist_directory({\"path\":\"docs\"})\nread_file({\"path\":\"README.md\"})\nread_file({\"path\":\"src/cli.ts\"})\nread_file({\"path\":\"src/tools/tools.ts\"})\nread_file({\"path\":\"docs/ollama.md\"})\nlist_directory({\"path\":\"src/tools\"})\nread_file({\"path\":\"src/run.ts\"})\nread_file({\"path\":\"src/session.ts\"})\nread_file({\"path\":\"src/reasoning.ts\"})\nread_file({\"path\":\"src/tools/index.ts\"})\nread_file({\"path\":\"src/settings.ts\"})\nread_file({\"path\":\"src/io.ts\"})\nrun_shell_command({\"command\":\"git log --oneline -15 && echo \\\"---STATUS---\\\" && git status --short && echo \\\"---BRANCH---\\\" && git branch --show-current\"})\nread_file({\"path\":\"src/utils.ts\"})\nlist_directory({\"path\":\"tests\"})\nread_file({\"path\":\"biome.json\"})\nread_file({\"path\":\"tsconfig.json\"})\nread_file({\"path\":\"tests/tools.test.ts\"})\nread_file({\"path\":\"LICENSE\"})\nrun_shell_command({\"command\":\"npm test 2>&1 | tail -40\"})\nwrite_file({\"path\":\"README.md\",\"content\":...\nread_file({\"path\":\"README.md\"})\nrun_shell_command({\"command\":\"npm run typecheck 2>&1 | tail -5 && echo \\\"=== LINT ===\\\" && npm run lint 2>&1 | tail -10\"})",
+  "total_tokens": 21003,
+  "reasoning": true,
+  "supports_preserve_reasoning": true,
+  "sampling_parameters": "top-k = 20, top-p = 0.95, temp = 0.6, ctk = q8_0, ctv = q8_0",
+  "observations": "The agent didn't notice the target issue."
+}
