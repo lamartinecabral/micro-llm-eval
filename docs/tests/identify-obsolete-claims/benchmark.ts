@@ -69,6 +69,7 @@ const resultFiles = [
   "bartowski-K2-Horizon-MoVA-36B-A4B-GGUF-IQ2_S.json",
   "bartowski-Laguna-XS-2.1-GGUF-IQ3_XXS.json",
   "bartowski-MiMo-V2.6-Distill-Qwen-9B-GGUF-Q4_K_M.json",
+  "bartowski-Muse-Glimmer-1.5-30B-GGUF-IQ3_XXS.json",
   "bartowski-Nanbeige_Nanbeige4.3-33B-GGUF-IQ2_XXS.json",
   "bartowski-ai9stars_G9v3-3B-GGUF-Q8_0.json",
   "bartowski-zai-org_GLM-4.7-Flash-GGUF-IQ3_M.json",

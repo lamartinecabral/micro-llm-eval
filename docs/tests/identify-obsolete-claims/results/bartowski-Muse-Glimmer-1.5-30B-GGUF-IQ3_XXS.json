@@ -1,0 +1,13 @@
+{
+  "inference_engine": "llama.cpp",
+  "model_id": "bartowski/Muse-Glimmer-1.5-30B-GGUF:IQ3_XXS",
+  "name": "Muse Glimmer 1.5 30B",
+  "category": "30B dense",
+  "verdict": "pass-correct",
+  "tool_calls": "list_directory({\"path\":\".\"})\nread_file({\"path\":\"README.md\"})\nread_file({\"path\":\"package.json\"})\nlist_directory({\"path\":\"src\"})\nlist_directory({\"path\":\"docs\"})\nlist_directory({\"path\":\"tests\"})\nlist_directory({\"path\":\"src/tools\"})\nread_file({\"path\":\"src/cli.ts\"})\nread_file({\"path\":\"docs/ollama.md\"})\nread_file({\"path\":\".gitignore\"})\nread_file({\"path\":\"src/tools/index.ts\"})\nread_file({\"path\":\"src/run.ts\"})\nread_file({\"path\":\"src/session.ts\"})\nread_file({\"path\":\"src/settings.ts\"})\nread_file({\"path\":\"src/utils.ts\"})\nread_file({\"path\":\"src/reasoning.ts\"})\nread_file({\"path\":\"src/io.ts\"})\nrun_shell_command({\"command\":\"git log --oneline -10; echo ---; grep -h -E 'name:|description:' src/tools/*.tool.ts | head -60; echo ---; cat LICENSE | head -5; echo ---; grep -rn \\\"webSearch\\\\|tavily\\\\|AGENTS\\\\|chrome\\\" src/ tests/ --include=\\\"*.ts\\\" -i | head -40\"})\nrun_shell_command({\"command\":\"grep -A6 -E '^\\\\s*(name|description)' src/tools/*.tool.ts; echo ===; grep -h 'z\\\\.' src/tools/*.tool.ts | head -80; echo ===; cat tsconfig.json biome.json\"})\nwrite_file({\"path\":\"README.md\",\"content\":...\nrun_shell_command({\"command\":\"git diff --stat; git status --short\"})",
+  "total_tokens": 13461,
+  "reasoning": "low",
+  "supports_preserve_reasoning": true,
+  "sampling_parameters": "temp = 1.0, top-p = 0.95, top-k = 64",
+  "observations": "Only `README.md` was changed. Key corrections to the stale version:\n\n- Removed non-existent features (**Correct**)\n- Documented the actual 7 tools (**Acceptable**)\n- Corrected details (**Acceptable**)\n- Added a project-layout section, provider example, and `npm run lint:fix` / typecheck commands (**Acceptable**)"
+}
