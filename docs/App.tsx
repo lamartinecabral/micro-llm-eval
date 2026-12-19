@@ -71,7 +71,7 @@ const Result = ({
           <summary>
             <b>Tool calls:</b>
           </summary>
-          <pre>{res.tool_calls}</pre>
+          <pre>{res.tool_calls.join("\n")}</pre>
         </details>
       )}
       {!!res.total_tokens && (
@@ -116,10 +116,7 @@ const ClassResults = ({
       if (a.total_tokens || b.total_tokens)
         return (a.total_tokens ?? 1e9) - (b.total_tokens ?? 1e9);
       if (a.tool_calls || b.tool_calls)
-        return (
-          (a.tool_calls?.split("\n").length ?? 1e9) -
-          (b.tool_calls?.split("\n").length ?? 1e9)
-        );
+        return (a.tool_calls?.length ?? 1e9) - (b.tool_calls?.length ?? 1e9);
       return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
     });
   return (

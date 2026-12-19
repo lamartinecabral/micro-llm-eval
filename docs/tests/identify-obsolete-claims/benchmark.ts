@@ -23,7 +23,12 @@ const resultSchema = z
       "8B sparse",
       "30B sparse",
     ]),
-    tool_calls: z.string().optional(),
+    tool_calls: z
+      .preprocess(
+        (val) => (typeof val === "string" ? val.split("\n") : val),
+        z.array(z.string()),
+      )
+      .optional(),
     total_tokens: z.number().optional(),
     reasoning: z.boolean().or(z.string()).optional(),
     supports_preserve_reasoning: z.boolean().optional(),
