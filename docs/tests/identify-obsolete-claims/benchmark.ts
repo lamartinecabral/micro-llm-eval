@@ -49,6 +49,7 @@ const cloudResultSchema = z.array(
 );
 
 const resultFiles = [
+  "Aleph-Alpha-Bienenelfe-Mini-GGUF-Q6_K.json",
   "AtomicChat-Flint-GGUF-IQ2_XXS.json",
   "AtomicChat-Ornith-1.5-35B-A3B-GGUF-IQ3_XXS.json",
   "AtomicChat-Qwen3.5-4B-GGUF-Q8_0.json",
